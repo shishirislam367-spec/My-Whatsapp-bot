@@ -1,0 +1,31 @@
+{
+  "packname": "My Sticker Pack",
+  "author": "My Bot",
+  "botName": "💌🥳 𝙺𝙰𝙻𝙰 𝙱𝙸𝙻𝙰𝙸🥳",
+  "botOwner": "🥳sʜɪsʜɪʀ🥳",
+  "autoUpdate": true,
+  "runMsg": false,
+  "ownerNumber": "8801905249135",
+  "botNumber": "8801621794375",
+  "botUid": "64133038919757",
+  "PREFIX": ".",
+  "timeZone": "Asia/Dhaka",
+  "admin": [
+    "8801905249135",
+    "150251562393841",
+    "64133038919757"
+  ],
+  "helpPic": "https://image2url.com/r2/default/images/1775553442471-a99dcfce-3c61-45b6-a8d2-e22e87b41679.png",
+  "welPic": "https://image2url.com/r2/default/images/1775553442471-a99dcfce-3c61-45b6-a8d2-e22e87b41679.png",
+  "PORT": "8000",
+  "delay": 100,
+  "msg": {
+    "modAdmin": true,
+    "ban": false
+  },
+  "imgurKey": "1e87dfc28df0bac",
+  "giphyApiKey": "qnl7ssQChTdPjsKta2Ax2LMaGXz303tq",
+  "commandMode": "public",
+  "description": "This is a bot for managing group commands and automating tasks.",
+  "version": "1.0.4"
+}
